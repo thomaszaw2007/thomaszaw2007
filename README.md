@@ -1,99 +1,47 @@
+# Hey, I’m Thomas 👋
 
-# Hey, I'm Thomas 👋
+I’m Thuta Zaw, a Year 2 Information Technology student at Singapore Polytechnic. I enjoy full-stack development because I like following a feature all the way through, from the button someone clicks to the row that gets saved in the database. Sometimes that also means spending an evening tracking down a one-line fix.
 
-I'm a Year 2 Information Technology student at Singapore Polytechnic who enjoys building things, exploring technology and figuring out how everything works behind the scenes.
+## Personal projects
 
-I'm particularly interested in software engineering and full-stack development. I enjoy turning ideas into actual working applications, even if it means spending hours debugging something that turns out to be a one-line fix.
+### SpendWise
 
-Still learning, still experimenting, and occasionally wondering why my code suddenly works.
+I built SpendWise outside of school to answer a question I wanted a budgeting app to handle well: how much can I spend once I’ve set money aside for a savings goal? You can track income and expenses, set budgets by category and explore your spending on a calendar or chart.
 
-## What I Work With
+I built the interface in vanilla JavaScript, connected it to an Express API and PostgreSQL, and tested it with Jest and Supertest. One detail I enjoyed working on was category archiving. You can retire a category you’ve stopped using and still see the transactions you recorded under it.
 
-**Languages & Web Development**
+[Try SpendWise](https://spendwise-do7f.onrender.com/) · [Source code](https://github.com/thomaszaw2007/SpendWise)
 
-HTML · CSS · JavaScript · Java · Python · SQL
+*The demo runs on Render with a Neon PostgreSQL database. The first load can take a moment. Please use fictional financial data when trying it.*
 
-**Backend & Database**
+## Academic projects
 
-Node.js · Express.js · PostgreSQL · JSP · JDBC · REST APIs
+### SP Eats
 
-**Development & Testing**
+My team built SP Eats for our Year 2 CI/CD module. It helps students decide where to eat across six campus food courts. I worked on stall and menu browsing, the campus map, student reviews and admin review tools. For the meal preference quiz, I built the interface and the API logic that matches answers to dishes.
 
-Git · GitHub · GitHub Actions · Jest · Supertest · Playwright
+After the module, I revisited my branch to fix a recommendation issue so dietary requirements carried through to the results. I also fixed Playwright compatibility in GitHub Actions and verified 446 passing local tests across unit, database integration and browser tests.
 
-**Data Analysis & Visualisation**
-
-Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook · Chart.js
-
-**Cloud & Deployment**
-
-Render · Neon PostgreSQL
-
-## Personal Projects
-
-### [SpendWise](https://github.com/thomaszaw2007/SpendWise)
-
-A full-stack personal finance management application that started as an idea I wanted to build outside of school.
-
-SpendWise helps users track their income, expenses, budgets and savings goals, with interactive charts to better understand their spending habits.
-
-I wanted to challenge myself by building a complete application, from designing the interface and writing backend logic to managing a database, testing features and deploying it online.
-
-Some of its main features include:
-
-- Income and expense tracking
-- Budget management and savings goals
-- Financial analytics and spending calendar
-- User authentication and private financial records
-- CSV export and custom categories
-- Responsive layouts with light and dark mode
-
-**Built with:** JavaScript, HTML, CSS, Node.js, Express.js, PostgreSQL and Chart.js.
-
-[Source Code](https://github.com/thomaszaw2007/SpendWise) · [Live Website](https://spendwise-do7f.onrender.com)
-
-*The website is hosted on a free plan, so the first load might take a little while. Feel free to explore it using fictional financial data.*
-
-## Academic Projects
-
-### [SP Eats](https://github.com/soc-cicd/ay2627s1-project-class-2b21-group-cicd2-1)
-
-
-
-A campus food discovery application developed with my teammates as part of my Year 2 CI/CD module.
-
-I mainly worked on food stall and menu browsing, search, food reviews, meal recommendations, the campus food map and automated testing.
-
-I also revisited the project after the module ended to fix outstanding issues and improve my previous implementations.
-
-**Built with:** JavaScript, Node.js, Express.js, PostgreSQL, Jest, Supertest and Playwright.
-
-[Source Code](https://github.com/thomaszaw2007/SP-Eats) · [Live Website](https://sp-eats.onrender.com)
+[Try SP Eats](https://sp-eats.onrender.com/) · [My project repository](https://github.com/thomaszaw2007/SP-Eats)
 
 ### Vision Screening Management System
 
-A Java web application developed with a classmate as part of my Java Application Development module.
+A classmate and I built this Java web application to manage vision screening events. I focused on participant registration and the tools staff use to find, update and deactivate records. One design choice was to let staff deactivate a participant while keeping their past event registrations intact. I used JSP for the forms and JDBC to connect them to PostgreSQL.
 
-My main focus was participant management, including registration, searching, filtering, updating records, activation and deactivation, input validation and database integration.
+*The coursework repository is private.*
 
-This project gave me more experience working with Java-based web applications and collaborating on a shared codebase.
+### Earlier coursework
 
-**Built with:** Java, JSP, JDBC, PostgreSQL, HTML, CSS and JavaScript.
+- **WellnessQuest** was my backend development assignment. I worked with Node.js, Express and MySQL on an app that connects wellness challenges with reward points and virtual pet progression.
+- **Eco Step** was an early HTML and CSS project. I built a multi-page environmental awareness site and practised keeping the navigation and layout consistent across pages.
 
-*Academic repository currently private.*
+## What I work with
 
-## A Little More About Me
+| Area | Tools |
+| --- | --- |
+| Languages and web | JavaScript, Java, Python, SQL, HTML, CSS |
+| Backend and databases | Node.js, Express.js, REST APIs, JSP, JDBC, PostgreSQL, MySQL |
+| Testing and delivery | Git, GitHub Actions, Jest, Supertest, Playwright, Render, Neon |
+| Data and visualisation | pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Chart.js |
 
-- I enjoy working on both the frontend and backend, especially seeing everything come together.
-- I like building applications that have an actual purpose beyond just getting them to work.
-- I'm currently exploring cloud deployment, backend development and database design.
-- I believe there's always something new to learn, no matter how much experience you have.
-- My GitHub is a collection of things I've built, things I've learned and things I'm still figuring out.
-
-## Let's Connect
-
-I'm always happy to connect with people who share similar interests in technology and software development.
-
-[LinkedIn](https://www.linkedin.com/in/thutazaw1/) · Singapore
-
-Thanks for stopping by!
+I’m based in Singapore and always happy to talk about software engineering, student projects or what you’re building. [Connect with me on LinkedIn](https://www.linkedin.com/in/thutazaw1/).
