@@ -58,6 +58,8 @@ Some of its main features include:
 
 ### [SP Eats](https://github.com/soc-cicd/ay2627s1-project-class-2b21-group-cicd2-1)
 
+
+
 A campus food discovery application developed with my teammates as part of my Year 2 CI/CD module.
 
 I mainly worked on food stall and menu browsing, search, food reviews, meal recommendations, the campus food map and automated testing.
@@ -65,6 +67,8 @@ I mainly worked on food stall and menu browsing, search, food reviews, meal reco
 I also revisited the project after the module ended to fix outstanding issues and improve my previous implementations.
 
 **Built with:** JavaScript, Node.js, Express.js, PostgreSQL, Jest, Supertest and Playwright.
+
+[Source Code](https://github.com/thomaszaw2007/SP-Eats) · [Live Website](https://sp-eats.onrender.com)
 
 ### Vision Screening Management System
 
